@@ -71,3 +71,15 @@ C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net
 C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\obj\Debug\net10.0\DotnetApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\obj\Debug\net10.0\DotnetApi.sourcelink.json
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Azure.Extensions.AspNetCore.Configuration.Secrets.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Azure.Security.KeyVault.Secrets.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\ujjwa\Azure-hosting-practice-with-react-dotnet\dotnet-api\bin\Debug\net10.0\appsettings.Production.json
